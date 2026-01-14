@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+torch
+plotly
+scikit-learn
+PyPDF2
+requests
+python-dotenv

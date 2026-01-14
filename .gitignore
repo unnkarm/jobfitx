@@ -1,0 +1,50 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===============================
+# Virtual Environments (DO NOT PUSH)
+# ===============================
+myenv/
+venv/
+env/
+.venv/
+
+# ===============================
+# Environment & Secrets
+# ===============================
+.env
+.env.*
+*.key
+
+# ===============================
+# OS / Editor Junk
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# Logs & Temp
+# ===============================
+*.log
+*.tmp
+*.bak
+
+# ===============================
+# Jupyter (if any)
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Training Artifacts (OPTIONAL)
+# ===============================
+# Uncomment if you DON'T want to push trained models
+# *.pth
+# *.pkl
+# *.joblib
